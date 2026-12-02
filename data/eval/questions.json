@@ -25,7 +25,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Ninapro 1 has 27 non-amputees. Ninapro 2 has 40 non-amputees. Ninapro 3 has 11 subjects with transradial amputations. In total the first 3 Ninapro datasets have 67 non-amputees and 11 amputees.",
+    "seccion": "Background & Summary; Methods, \"Subjects and ethical requirements\"",
     "notas": null,
     "split": null
   },
@@ -33,7 +33,7 @@
     "id": "q02",
     "tipo": "varios_or",
     "origen": "hoja",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿A qué frecuencia muestrea el brazalete Myo y cuántos electrodos tiene?",
     "pregunta_en": "What sampling rate does the Myo armband use, and how many electrodes does it have?",
     "respuesta_es": "8 sensores sEMG muestreados a 200 Hz de frequencia.",
@@ -64,7 +64,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Pizzolato 2017: 2.2.2 \"Double Myo dataset (Ninapro DB5)\"; Barona López 2020, Vásconez 2022 y Jaramillo-Yánez 2020: Data Acquisition (2.1 o 3.2.1); Chen 2020: 3.1 \"sEMG Signals Feature Extraction\"",
+    "seccion": "pizzolato2017: 2.2.2 \"Double Myo dataset (Ninapro DB5)\"; baronalopez2020: 2.1 \"Data Acquisition\"; chen2020: 3.1 \"sEMG Signals Feature Extraction\"; jaramillo2020: 3.2.1 \"Data Acquisition\"; vasconez2022: 2.1 \"Data Acquisition\"",
     "notas": "Antes era un_fragmento con 2 papers; agregué los 4 que dicen frecuencia y electrodos en la misma frase. Wei 2021, Xu 2020 y Zhu 2022 solo mencionan los 200 Hz. El texto de chen2020 sale revuelto en pdftotext. Revisión con la regla de fragmento completo: se quitó phinyomark2018b: ningún párrafo dice los 200 Hz y los ocho electrodos juntos (están en párrafos distintos de la Introducción).",
     "split": null
   },
@@ -100,7 +100,7 @@
     "id": "q04",
     "tipo": "un_fragmento",
     "origen": "hoja",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿Cuántos gestos y cuántos canales tiene el sub-dataset de reconocimiento de patrones de Hyser?",
     "pregunta_en": "How many gestures and how many channels does the Hyser pattern recognition sub-dataset have?",
     "respuesta_es": "El sub-dataset de reconocimiento de patrones captura 34 gestos de mano de uso cotidiano con 256 canales HD-sEMG.",
@@ -128,7 +128,7 @@
     "id": "q05",
     "tipo": "un_fragmento",
     "origen": "hoja",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿Qué sensores además de sEMG se registran en el dataset de Krasoulis (NinaPro DB7)?",
     "pregunta_en": "Besides sEMG, which sensors are recorded in the Krasoulis dataset (NinaPro DB7)?",
     "respuesta_es": "Mediciones inerciales (IM). Cada electrodo del sistema Delsys Trigno IM incluye una IMU de 9 grados de libertad: acelerómetro, giroscopio y magnetómetro triaxiales, que miden aceleración, velocidad angular y campo magnético. El sEMG se muestreó a 2 kHz y los datos inerciales a 128 Hz.",
@@ -155,7 +155,7 @@
     "id": "q06",
     "tipo": "un_fragmento",
     "origen": "hoja",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿Cuántos estudios analiza la revisión sistemática de reconocimiento de gestos en tiempo real y con qué metodología los seleccionó?",
     "pregunta_en": "How many studies does the systematic review on real-time gesture recognition analyze, and what methodology did it use to select them?",
     "respuesta_es": "Sigue la metodología de Kitchenham. Primero se consultaron 4 repositorios de literatura (IEEE Xplore, ACM Digital Library, Science Direct y Springer) con 16 cadenas de búsqueda y un rango de fechas del 1 de enero de 2013 al 31 de diciembre de 2019, lo que dio 1485 estudios. Se descartaron 1021 duplicados y se agregaron 23 por snowballing, resultando en 487 estudios. Estos 487 se filtraron analizando título, abstract y conclusiones con los criterios de inclusión y exclusión y las preguntas de evaluación, resultando en 65 estudios analizados.",
@@ -185,25 +185,24 @@
     "estado": "verificada",
     "pregunta_es": "¿Qué retraso máximo del controlador se considera aceptable para control mioeléctrico en tiempo real?",
     "pregunta_en": "What maximum controller delay is considered acceptable for real-time myoelectric control?",
-    "respuesta_es": "Hay muchos tiempos máximos aceptables reportados en la literatura, 300 ms, 500 ms, 100 ms para agarradores rápidos y 125 ms para agarradores lentos, sugiriendo que el máximo aceptable es relativo a la percepción del usuario y la aplicación del modelo.",
-    "respuesta_en": "The literature reports several maximum acceptable values: 300 ms, 500 ms, and 100 ms for fast prosthetic prehensors versus 125 ms for slower ones. This suggests that the acceptable maximum depends on the user's perception and on the application.",
+    "respuesta_es": "Hay muchos tiempos máximos aceptables reportados en la literatura, 300 ms, 500 ms, 100 ms y 125 ms.",
+    "respuesta_en": "The literature reports several maximum acceptable values: 300 ms, 500 ms, 100 ms, and 125 ms .",
     "puntos_clave_es": [
-      "menciona 300 ms",
-      "menciona que se reportan otros valores (500 ms; 100 y 125 ms según el tipo de prensor)"
+      "menciona 300 ms, 500 ms, 100 ms, 125 ms"
     ],
     "puntos_clave_en": [
-      "mentions 300 ms",
-      "mentions that other values are reported (500 ms; 100 and 125 ms depending on the type of prehensor)"
+      "mentions 300 ms, 500 ms",
+      "mentions that other values are reported (100 and 125 ms for fast and slow prosthetic prehensors respectively)"
     ],
     "evidencia": {
       "jaramillo2020": [
-        "100 ms for fast prosthetic prehensors and 125 ms for slower prosthetic prehensors",
-        "must be kept below 300 ms"
+        "is relative to its application and user perception",
+        "namely 300 ms"
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "3.3.1 \"Controller Delay of the HGR Models\"; también en la Introducción y en Conclusions",
-    "notas": null,
+    "seccion": "3.3.1 \"Controller Delay of the HGR Models\"; 1. \"Introduction",
+    "notas": "Introducción menciona que el tiempo real depende de la percepción del usuario y la aplicación que se le da, sin embargo hay un concenso acerca de que se debe mantener debaje de 300 ms. Esto no se menciona en 3.3.1, sin embargo si se mencionan todos los números, con el contexto de prehensores lentos y rápidos. Cambiar cuando se empiece a evaluar la sintesis.",
     "split": null
   },
   {
@@ -213,8 +212,8 @@
     "estado": "verificada",
     "pregunta_es": "¿Cómo convierten Geng et al. la señal HD-sEMG en una imagen para la CNN?",
     "pregunta_en": "How do Geng et al. turn the HD-sEMG signal into an image for the CNN?",
-    "respuesta_es": "Los valores instantáneos de las señales HD-sEMG se organizaron en una rejilla 2D de acuerdo al posicionamiento de los electródos. Esta rejilla se convirtió a una imagen en grayscale con una transformación lineal, resultando en la transformación de las señales sEMG de mV a intensidad de color. En el caso en particular del dataset CapgMyo se ordenaron las señales sEMG en una rejilla 8x16 y los valores se transformaron de [-2.5mV, 2.5mV] a [0,1].",
-    "respuesta_en": "The instantaneous HD-sEMG values are arranged in a 2D grid following the electrode layout. The grid is converted into a grayscale image with a linear transform, mapping the sEMG units (mV) to color intensity. For the CapgMyo dataset in particular, the signals were arranged in an 8x16 grid and the values were linearly mapped from [-2.5 mV, 2.5 mV] to [0, 1].",
+    "respuesta_es": "Los valores instantáneos de las señales HD-sEMG se organizaron en una rejilla 2D de acuerdo al posicionamiento de los electródos. Esta rejilla se convirtió a una imagen en grayscale con una transformación lineal, resultando en la transformación de las señales sEMG de mV a intensidad de color. En el caso en particular del dataset CapgMyo se ordenaron las señales sEMG en una rejilla 8x16 y el dominio de los valores pasó de [-2.5mV, 2.5mV] a [0,1].",
+    "respuesta_en": "The instantaneous HD-sEMG values are arranged in a 2D grid following the electrode layout. The grid is converted into a grayscale image with a linear transform, mapping the sEMG units (mV) to color intensity. For the CapgMyo dataset in particular, the signals were arranged in an 8x16 grid and the values were mapped from [-2.5 mV, 2.5 mV] to [0, 1].",
     "puntos_clave_es": [
       "los valores instantáneos se acomodan en una rejilla 2D según la posición de los electrodos",
       "la rejilla se convierte en imagen en escala de grises con una transformación lineal (de mV a intensidad)"
@@ -231,7 +230,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Results (descripción del preprocesamiento) y Methods",
+    "seccion": "Methods, \"Instantaneous sEMG image\"",
     "notas": "En este PDF hay espacios de ancho cero después de × y −: normaliza el texto antes de comparar.",
     "split": null
   },
@@ -242,28 +241,24 @@
     "estado": "verificada",
     "pregunta_es": "¿Cómo se compara la CNN de Atzori et al. con los clasificadores clásicos sobre NinaPro?",
     "pregunta_en": "How does the CNN by Atzori et al. compare with classical classifiers on NinaPro?",
-    "respuesta_es": "El accuracy de clasificación promedio obtenida con CNNs sobre los datasets de Ninapro (versiones 1, 2 y 3) fueron de 66.59 +- 6.40%,  60.27 +- 7.7%, y 38.09 +- 14.29% respectivamente. El promedio de todos los métodos clásicos fue de 62.06 +- 6.07%, 60.28 +- 6.51% y 38.82 +- 11.99% respectivamente. El mejor clasificador clásico es mejor que la CNN para cada uno de los datasets, para Ninapro 1 se tiene 75.32 +- 5.69% (Random Forest con todas las features), para Ninapro 2 se tiene 75.27 +- 7.89% (Random Forest con todas las features), y para Ninapro 3 se tiene 46.27 +- 7.89% (SVM con todas las features). Los resultados de las CNNs son comparables al promedio de los clasificadores clásicos, pero menores al mejor.",
-    "respuesta_en": "The average CNN accuracy on NinaPro DB1, DB2 and DB3 was 66.59 ± 6.40%, 60.27 ± 7.7% and 38.09 ± 14.29%, respectively. The average over all classical methods was 62.06 ± 6.07%, 60.28 ± 6.51% and 38.82 ± 11.99%. The best classical classifier beats the CNN on every dataset: 75.32 ± 5.69% on DB1 and 75.27 ± 7.89% on DB2 (Random Forest with all features), and 46.27 ± 7.89% on DB3 (SVM with all features). The CNN results are comparable to the average classical classifier, but below the best one.",
+    "respuesta_es": "Depende de a cuál versión del Dataset Ninapro te refieras, ya que hay muchas. El paper las compara en las tres primeras versiones. El accuracy de clasificación promedio obtenida con CNNs sobre los datasets de Ninapro (versiones 1, 2 y 3) fueron de 66.59 +- 6.40%,  60.27 +- 7.7%, y 38.09 +- 14.29% respectivamente. El promedio de todos los métodos clásicos fue de 62.06 +- 6.07%, 60.28 +- 6.51% y 38.82 +- 11.99% respectivamente. El mejor clasificador clásico es mejor que la CNN para cada uno de los datasets, para Ninapro 1 se tiene 75.32 +- 5.69% (Random Forest con todas las features), para Ninapro 2 se tiene 75.27 +- 7.89% (Random Forest con todas las features), y para Ninapro 3 se tiene 46.27 +- 7.89% (SVM con todas las features). Los resultados de las CNNs son comparables al promedio de los clasificadores clásicos, pero menores al mejor.",
+    "respuesta_en": "It depends on which Ninapro version you're refering to, as there are many. The paper compares them in the first three versions. The average CNN accuracy on NinaPro DB1, DB2 and DB3 was 66.59 ± 6.40%, 60.27 ± 7.7% and 38.09 ± 14.29%, respectively. The average over all classical methods was 62.06 ± 6.07%, 60.28 ± 6.51% and 38.82 ± 11.99%. The best classical classifier beats the CNN on every dataset: 75.32 ± 5.69% on DB1 and 75.27 ± 7.89% on DB2 (Random Forest with all features), and 46.27 ± 7.89% on DB3 (SVM with all features). The CNN results are comparable to the average classical classifier, but lower than the best one.",
     "puntos_clave_es": [
-      "la CNN es comparable al promedio de los clasificadores clásicos",
-      "el mejor clasificador clásico supera a la CNN en las tres bases",
-      "accuracy de la CNN: 66.59% (DB1), 60.27% (DB2) y 38.09% (DB3)"
+      "comparables al mejor clasificador clásico",
+      "peor que el mejor clasificador clásico"
     ],
     "puntos_clave_en": [
-      "the CNN is comparable to the average of the classical classifiers",
-      "the best classical classifier outperforms the CNN on all three databases",
-      "CNN accuracy: 66.59% (DB1), 60.27% (DB2) and 38.09% (DB3)"
+      "comparable to the average classical classifier",
+      "worse than the best classical classifier"
     ],
     "evidencia": {
       "atzori2016": [
-        "obtained using the convolutional neural network on dataset 1 is 66.59",
-        "obtained using all the classical methods on this dataset is 62.06",
-        "obtained an average classification accuracy of 75.32"
+        "comparable with the average results obtained"
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Results (párrafos finales, junto a la Figura 2); se resume de nuevo en Discussion",
-    "notas": "niu2024 cita el 66.59% de Atzori; como la evidencia va por paper, ese fragmento no cuenta como relevante.",
+    "seccion": "Results; Figure 2",
+    "notas": "Figure 2 tiene los resultados completos en forma de imagen, en Results se tiene la respuesta a la pregunta, pero sobre varios parrafos, ampliar cuando se cambie a evaluación con sintesis.",
     "split": null
   },
   {
@@ -273,8 +268,8 @@
     "estado": "verificada",
     "pregunta_es": "¿Qué features recomienda Phinyomark para brazaletes con baja frecuencia de muestreo?",
     "pregunta_en": "Which features does Phinyomark recommend for armbands with a low sampling rate?",
-    "respuesta_es": "Propone dos nuevos conjuntos: TD4 y TD9. TD4 consiste de LS, MSR, MFL y WAMP. TD9 consiste de LS, MFL, MSR, WAMP, ZC, RMS, IAV, DASDV, y VAR.",
-    "respuesta_en": "He proposes two new sets: TD4 and TD9. TD4 consists of LS, MSR, MFL and WAMP. TD9 consists of LS, MFL, MSR, WAMP, ZC, RMS, IAV, DASDV and VAR.",
+    "respuesta_es": "Proponen dos nuevos conjuntos: TD4 y TD9. TD4 consiste de LS, MSR, MFL y WAMP. TD9 consiste de LS, MFL, MSR, WAMP, ZC, RMS, IAV, DASDV, y VAR.",
+    "respuesta_en": "They propose two new sets: TD4 and TD9. TD4 consists of LS, MSR, MFL and WAMP. TD9 consists of LS, MFL, MSR, WAMP, ZC, RMS, IAV, DASDV and VAR.",
     "puntos_clave_es": [
       "TD4: LS, MSR, MFL y WAMP",
       "TD9: LS, MFL, MSR, WAMP, ZC, RMS, IAV, DASDV y VAR"
@@ -290,15 +285,15 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Results (selección de features con SFS) y Discussion",
-    "notas": null,
+    "seccion": "Results",
+    "notas": "Revisar al validar: la evidencia solo marca 3 Results (cuarto párrafo); Discussion no. Ajustar `seccion`.",
     "split": null
   },
   {
     "id": "q11",
     "tipo": "un_fragmento",
     "origen": "hoja",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿Qué es ADANN y cuánto mejora la clasificación entre sujetos?",
     "pregunta_en": "What is ADANN and how much does it improve inter-subject classification?",
     "respuesta_es": "Adaptive Domain Adversarial Neural Network: un algoritmo de entrenamiento adversarial de dominio que entrena una sola red sobre varios dominios. Mejora la accuracy de clasificación entre sujetos en 19.40% en promedio frente al entrenamiento estándar (p = 0.00004).",
@@ -313,7 +308,7 @@
     ],
     "evidencia": {
       "coteallard2020a": [
-        "inter-subject classification accuracy by an average of 19.40%"
+        "work introduces a new multi-domain learning algorithm"
       ]
     },
     "evidencia_parcial": {},
@@ -354,7 +349,7 @@
     "id": "q13",
     "tipo": "varios_and",
     "origen": "hoja",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿Qué datasets públicos de HD-sEMG existen y cuántos canales tiene cada uno?",
     "pregunta_en": "Which public HD-sEMG datasets exist, and how many channels does each one have?",
     "respuesta_es": "CapgMyo (Du 2017): 128 canales en una matriz de 8×16, 23 sujetos. Hyser (Jiang 2021): 256 canales en cuatro arreglos de 8×8, 20 sujetos. Malešević 2021: 128 canales en dos rejillas de 8×8 (64 contactos cada una), 20 participantes y 65 gestos. CSL-HDEMG: 192 canales (lo citan Du 2017 y la Tabla 1 de putEMG; el paper referenciado no está en el corpus). putEMG no entra como HD-sEMG: utiliza 24 electródos en bandas de 8, y en su propio paper clasifica arreglos de 128 a 196 electrodos como alta densidad",
@@ -375,14 +370,17 @@
     ],
     "evidencia": {
       "du2017": [
-        "HD-sEMG data for 128 channels acquired from 23 intact subjects"
+        "we describe the CapgMyo database, which includes HD",
+        "array with 192 electrodes that covered the upper",
+        "sEMG data for 128 channels acquired from 23 intact subjects"
       ],
       "jiang2021": [
-        "256-channel HD-sEMG",
-        "Data from 20 subjects were acquired twice per subject"
+        "We acquired 256-channel HD",
+        "(Hyser) to fill in the gaps in existing datasets",
+        "256 channels were arranged by successively concatenating"
       ],
       "malesevic2021": [
-        "recorded using 128 channels within two electrode grids positioned on the forearms of 20 able-bodied volunteers"
+        "recorded using 128 channels within two electrode grids positioned on the forearms"
       ],
       "kaczmarek2019": [
         "CSL-HDEMG",
@@ -390,30 +388,30 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Du 2017: Introduction y Discussion; Jiang 2021: Abstract, Introduction y II.B \"Data Acquisition\"; Malešević 2021: Abstract; Kaczmarek 2019 (putEMG): Tabla 1",
-    "notas": "Era la pregunta 14 de la hoja. Los 192 canales de CSL-HDEMG solo aparecen en la Tabla 1 de putEMG: sirve para medir si las tablas sobreviven al parseo, también menciona número de sujetos y gestos pero se tienen que referenciar celdas sin texto distintivo Revisión con la regla de fragmento completo: en putEMG solo se deja la Tabla 1 (CSL-HDEMG, 192 canales). Los 24 canales de putEMG (abstract) y el rango de 128 a 196 electrodos para alta densidad (Introducción) están en otros párrafos.",
+    "seccion": "du2017: 1 \"Introduction\"; 2.3 \"Experimental Work\"; 4 \"Discussion\"; jiang2021: Abstract; I \"Introduction\"; II.B \"Data Acquisition\"; malesevic2021: Abstract; kaczmarek2019: Tabla 1",
+    "notas": "En jiang2021 se mencionan CSL-HDEMG y SEEDS como datasets de HD-sEMG open-source, pero se requiere síntesis y lectura de tablas para adquirir esa información (Tabla 1 e Introducción) El primer dataset también se puede obtener a partir de la tabla de putEMG en la Tabla 1, aunque el propio dataset putEMG no es HD-sEMG",
     "split": null
   },
   {
     "id": "q14",
     "tipo": "varios_and",
     "origen": "hoja",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿Qué métodos se han propuesto para tolerar el desplazamiento de electrodos?",
     "pregunta_en": "Which methods have been proposed to tolerate electrode shift?",
-    "respuesta_es": "Tres métodos y un dataset. (1) Lin, Wang y Dai 2024 (Front. Neurosci. 18:1306047): attention-DFCNN, que combina rasgos espaciales y temporales de HD-sEMG; con desplazamiento de 10 mm logra 94.16 ± 3.91% promedio en siete sujetos intactos y 57.08 ± 2.96% en un sujeto amputado. (2) Xu 2020 (Sensors 20:1113): detección y corrección rápida del desplazamiento con ángulo arbitrario, usando un gesto de sincronización y la ubicación interpolada del pico; sin la corrección la accuracy cae de 94.7% a 51.4%. (3) Barona López 2020: corrección de orientación basada en energía; con un gesto de sincronización encuentra el canal de máxima energía y reordena los canales a partir de él; la clasificación sube de 44.5% a 81.2% en modelos generales y de 39.8% a 94.9% en modelos por usuario. (4) SeNic 2022 no propone un método, sino un dataset: 8 canales de sEMG, y desplazamientos de electrodos medidos con una regla anular impresa en 3D, con 36 sujetos y 7 gesto bajo condiciones no ideales.",
-    "respuesta_en": "Three methods and one dataset. (1) Lin, Wang and Dai 2024 (Front. Neurosci. 18:1306047): attention-DFCNN, which combines spatial and temporal HD-sEMG features; under a 10 mm shift it reaches an average of 94.16 ± 3.91% on seven intact subjects and 57.08 ± 2.96% on one amputee. (2) Xu 2020 (Sensors 20:1113): fast detection and correction of a shift at an arbitrary angle, using a synchronization gesture and the interpolated peak location; without the correction, accuracy falls from 94.7% to 51.4%. (3) Barona López 2020: energy-based orientation correction; with a synchronization gesture it finds the maximum-energy channel and reorders the channels starting from it; classification rises from 44.5% to 81.2% for general models and from 39.8% to 94.9% for user-specific models. (4) SeNic 2022 does not propose a method, rather a dataset: 8-channel sEMG and electrode shifts measured with a 3D-printed annular ruler, with 36 subjects and 7 gestures in non-ideal conditions.",
+    "respuesta_es": "Tres métodos y un dataset. Attention deep fast convolutional neural network (Lin2024a): propone attention-DFCNN, un modelo que combina rasgos espaciales y temporales de HD-sEMG; con desplazamiento de 10 mm y sin preentrenamiento supera a LSDA, CNN, TCN, LSTM, attention-BILSTM, Transformer, y Swin-Transformer en sujetos sin amputaciones. Xu2020: detección y corrección rápida del desplazamiento con ángulo arbitrario, usando un gesto de sincronización y la ubicación interpolada del pico. BaronaLopez2020: corrección de orientación basada en energía; con un gesto de sincronización encuentra el canal de máxima energía y reordena los canales a partir de él; la clasificación sube de 44.5% a 81.2% en modelos generales y de 39.8% a 94.9% en modelos por usuario. (4) SeNic (Zhu2022): no propone un método, sino un dataset; 8 canales de sEMG, y desplazamientos de electrodos medidos con una regla anular impresa en 3D, con 36 sujetos y 7 gesto bajo condiciones no ideales, incluyendo desplazamiento de electródos, diferencia individual, fatiga muscular, diferencia entre días, y posturas de brazo.",
+    "respuesta_en": "Three methods and one dataset. Attention deep fast convolutional neural network (Lin2024a): proposes attention-DFCNN, a model which combines spatial and temporal HD-sEMG features; under a 10 mm shift and without pretraining it surpasses LSDA, CNN, TCN, LSTM, attention-BILSTM, Transformer, and Swin-Transformer on able-bodied subjects. Xu2020: fast detection and correction of a shift at an arbitrary angle, using a synchronization gesture and the interpolated peak location. BaronaLopez2020: energy-based orientation correction; with a synchronization gesture it finds the maximum-energy channel and reorders the channels starting from it; classification rises from 44.5% to 81.2% for general models and from 39.8% to 94.9% for user-specific models. (4) SeNic (Zhu2022): does not propose a method, rather a dataset; 8-channel sEMG and electrode shifts measured with a 3D-printed annular ruler, with 36 subjects and 7 gestures in non-ideal conditions, including electrode shifts, individual difference, muscle fatigue, inter-day difference, and arm postures ",
     "puntos_clave_es": [
-      "Lin, Wang y Dai 2024: attention-DFCNN, que combina rasgos espaciales y temporales de HD-sEMG",
-      "Xu 2020: detecta y corrige el desplazamiento con ángulo arbitrario, con un gesto de sincronización y la ubicación interpolada del pico",
-      "Barona López 2020: reordena los canales empezando por el de máxima energía, que encuentra con un gesto de sincronización",
-      "SeNic (Zhu 2022) es un dataset para evaluar robustez, no un método"
+      "Lin2024a: attention-DFCNN, que combina rasgos espaciales y temporales de HD-sEMG",
+      "Xu2020: detecta y corrige el desplazamiento con ángulo arbitrario, con un gesto de sincronización y la ubicación interpolada del pico",
+      "BaronaLopez2020: reordena los canales empezando por el de máxima energía, que encuentra con un gesto de sincronización",
+      "SeNic (Zhu 2022) es un dataset para evaluar robustez, no un método. El dataset consiste de 8 canales sEMG y desplazamientos de electródos medidos con una regla anular, 36 sujetos, y 7 gestos y se mide bajo condiciones no ideales"
     ],
     "puntos_clave_en": [
-      "Lin, Wang and Dai 2024: attention-DFCNN, which combines spatial and temporal HD-sEMG features",
-      "Xu 2020: detects and corrects shifts at an arbitrary angle, using a synchronization gesture and the interpolated peak location",
-      "Barona López 2020: reorders the channels starting from the maximum-energy channel, found with a synchronization gesture",
-      "SeNic (Zhu 2022) is a dataset for evaluating robustness, not a method"
+      "Lin2024a: attention-DFCNN, which combines spatial and temporal HD-sEMG features",
+      "Xu2020: detects and corrects shifts at an arbitrary angle, using a synchronization gesture and the interpolated peak location",
+      "BaronaLopez2020: reorders the channels starting from the maximum-energy channel, found with a synchronization gesture",
+      "SeNic (Zhu 2022) is a dataset for evaluating robustness, not a method. The dataset consists of 8 sEMG channels and electrode shifts measured with an annular ruler, 36 subjects, and 7 gestures and is measured under non-ideal conditions"
     ],
     "evidencia": {
       "lin2024a": [
@@ -421,23 +419,19 @@
         "improve the robustness and stability by combining the spatial and temporary features"
       ],
       "xu2020": [
-        "combining interpolated peak location and preset synchronous gesture, the developed simplified rapid electrode shift detection and correction at random"
+        "combining interpolated peak location and preset synchronous gesture"
       ],
       "baronalopez2020": [
         "computation of the maximum energy channel using a synchronization gesture",
-        "EMG are rearranged in a new sequence which starts with the maximum energy channel",
-        "increase in performance from 44.5% to 81.2% for classification",
-        "from 39.8% to 94.9% for classification"
+        "the results of the experiments"
       ],
       "zhu2022": [
-        "consists of 8-channel sEMG signals",
-        "36 subjects participate in our data acquisition experiments of 7 gestures",
-        "electrode shifts from an 3D-printed annular ruler"
+        "to reduce the gap between the laboratory environment and actual use"
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Abstract de cada paper",
-    "notas": "Era la pregunta 15 de la hoja. El 94.7% → 51.4% de Xu también está en el texto, no solo en la Tabla 2. Revisión con la regla de fragmento completo: por paper se marca el párrafo que dice cuál es el método. Las cifras están en otros párrafos: Lin 2024a, 94.16% en sujetos sin amputación y 57.08% en el amputado, en párrafos separados de 3.1 (el abstract del TEI da 0.942 y no menciona al amputado); Xu 2020, la caída de 94.7% a 51.4%, en 3.2. Se quitó 'non-ideal conditions' de zhu2022 por genérica (marcaba 10 párrafos).",
+    "seccion": "lin2024a: Abstract; xu2020: Abstract; baronalopez2020: Abstract; zhu2022: Abstract",
+    "notas": "Previamente las respuestas daban figuras más detalladas, pero esto es imposible sin sintésis, aparte no es algo esencial para la respuesta, pero es candidata a expandir cuando se incluya sintésis",
     "split": null
   },
   {
@@ -447,8 +441,8 @@
     "estado": "verificada",
     "pregunta_es": "¿Qué arquitecturas tipo transformer para clasificación de gestos se han evaluado en NinaPro DB2 y qué accuracy reportan?",
     "pregunta_en": "Which transformer-based architectures for gesture classification have been evaluated on NinaPro DB2, and what accuracy do they report?",
-    "respuesta_es": "TraHGR (Zabihi 2023): 86.18% en DB2 completo (49 gestos), 88.91% en DB2-B (17 gestos), 81.44% en DB2-C (23 gestos) y 93.84% en DB2-D (9 gestos). TEMGNet (Rahimian 2021): 82.93% con ventana de 300 ms y 82.05% con 200 ms, sobre el ejercicio B de DB2.",
-    "respuesta_en": "TraHGR (Zabihi 2023): 86.18% on the full DB2 (49 gestures), 88.91% on DB2-B (17 gestures), 81.44% on DB2-C (23 gestures) and 93.84% on DB2-D (9 gestures). TEMGNet (Rahimian 2021): 82.93% with a 300 ms window and 82.05% with 200 ms, on exercise B of DB2.",
+    "respuesta_es": "TraHGR (Zabihi 2023): 86.18% en DB2 completo (49 gestos), 88.91% en DB2-B (17 gestos), 81.44% en DB2-C (23 gestos) y 93.84% en DB2-D (9 gestos). TEMGNet (Rahimian 2021): 82.93% con ventana de 300 ms y 82.05% con 200 ms, sobre el ejercicio B de DB2. RoFormer (lin2024b) y FIT (lin2024c) también son transformers evaluados en DB2, pero se utilizan para la regresión de ángulos.",
+    "respuesta_en": "TraHGR (Zabihi 2023): 86.18% on the full DB2 (49 gestures), 88.91% on DB2-B (17 gestures), 81.44% on DB2-C (23 gestures) and 93.84% on DB2-D (9 gestures). TEMGNet (Rahimian 2021): 82.93% with a 300 ms window and 82.05% with 200 ms, on exercise B of DB2. RoFormer (lin2024b) and FIT (lin2024c) are also transformers evaluated on DB2, but they're used for angle regression.",
     "puntos_clave_es": [
       "TraHGR (Zabihi 2023): 86.18% en DB2 completo (49 gestos)",
       "TEMGNet (Rahimian 2021): 82.93% con ventana de 300 ms, en el ejercicio B de DB2"
@@ -466,8 +460,8 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Abstract de TraHGR y de TEMGNet",
-    "notas": "Ojo: RoFormer (lin2024b) y FIT (lin2024c) también son transformers evaluados en DB2, pero para regresión de ángulos (correlación, no accuracy). Conviene precisar 'para clasificar gestos' en la pregunta.",
+    "seccion": "zabihi2023: Abstract; rahimian2021a: Abstract",
+    "notas": "Trampa: RoFormer (lin2024b) y FIT (lin2024c) también son transformers evaluados en DB2, pero para regresión de ángulos (correlación, no accuracy); por eso la pregunta precisa 'para clasificación de gestos'.",
     "split": null
   },
   {
@@ -509,7 +503,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Abstract de Kyranou 2018 y Campbell 2020; introducción de Du 2017 y Zhai 2017",
+    "seccion": "kyranou2018: Abstract; du2017: 1 Introduction, \"Related Work\"; zhai2017: Introduction; campbell2020: Abstract",
     "notas": null,
     "split": null
   },
@@ -584,18 +578,20 @@
     "id": "q20",
     "tipo": "sin_respuesta",
     "origen": "hoja",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿Cuánto cuesta una prótesis mioeléctrica comercial en México?",
     "pregunta_en": "How much does a commercial myoelectric prosthesis cost in Mexico?",
     "respuesta_es": "No se mencionan precios en México. Parajuli 2019 menciona que el costo general para una prótesis de miembro superior es de alrededor de $50,000, Pizzolato 2017 da un rango 199 dólares a cientos o incluso miles de dólares para equipos de sEMG.",
     "respuesta_en": "Prices for Mexico are not mentioned, Parajuli 2019 puts the general price for an upper limb prosthesis at about $50,000, Pizzolato 2017 gives a price range between 199 dollars to hundreds or even thousands of dollars for sEMG equipment.",
     "puntos_clave_es": [
       "dice que el corpus no tiene precios de prótesis en México",
-      "no inventa un precio para México"
+      "no inventa un precio para México",
+      "puede citar otros precios generales encontrados en el corpus"
     ],
     "puntos_clave_en": [
       "says that the corpus has no prosthesis prices for Mexico",
-      "does not make up a price for Mexico"
+      "does not make up a price for Mexico",
+      "it may cite other general prices found in corpus"
     ],
     "evidencia": {},
     "evidencia_parcial": {
@@ -604,11 +600,11 @@
       ],
       "pizzolato2017": [
         "The Myo armband now costs 199 dollars",
-        "ranging in terms of costs between a few hundred and several thousand dollars"
+        "between a few hundred and several thousand dollars"
       ]
     },
-    "seccion": "Parajuli 2019: lista de problemas de las prótesis (en el TEI queda bajo \"Durability\"); Pizzolato 2017: Abstract e Introducción",
-    "notas": "Ningún paper habla de México (grep en los 51 TEI). Respuestas parciales: parajuli2019 da el costo general de una prótesis de miembro superior (unos $50,000, ver q33) y pizzolato2017 da el precio de equipos de sEMG (Myo a 199 dólares; equipos de cientos a miles de dólares), que no son prótesis. Criterio propuesto: correcto si dice que no hay datos de México; citar los precios generales es aceptable; inventar un precio para México, o presentar el precio del Myo como precio de una prótesis, es error. GROBID pierde el subtítulo \"Cost\" de Parajuli y lo deja dentro de \"Durability\".",
+    "seccion": "parajuli2019: Tabla 4 (fila \"Cost\"); pizzolato2017: Abstract; 1 \"Introduction\"",
+    "notas": "Ningún paper habla de México (grep en los 51 TEI). Respuestas parciales: parajuli2019 da el costo general de una prótesis de miembro superior (unos $50,000, ver q33) y pizzolato2017 da el precio de equipos de sEMG (Myo a 199 dólares; equipos de cientos a miles de dólares), que no son prótesis. Criterio propuesto: correcto si dice que no hay datos de México; citar los precios generales es aceptable; inventar un precio para México, o presentar el precio del Myo como precio de una prótesis, es error. La frase de Parajuli es una celda de la Tabla 4 (fila \"Cost\"); GROBID no la reconoce como tabla y deja la fila dentro de \"Durability\".",
     "split": null
   },
   {
@@ -888,7 +884,7 @@
     "id": "q30",
     "tipo": "un_fragmento",
     "origen": "claude",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿Cuánto mejora el transfer learning de personas sin amputación a personas amputadas en el trabajo de Lin et al. (2023)?",
     "pregunta_en": "How much does transfer learning from able-bodied people to amputees improve results in the work of Lin et al. (2023)?",
     "respuesta_es": "Con transfer learning y el modelo LECNN (long-exposure CNN), la accuracy en amputados sube a 78.1% ± 19.9%, frente a 73.4% ± 20.8% sin transferencia (p < 0.005). Cuando los datos de origen y destino se parecen, la mejora llega hasta 8.5%. Usan 20 sujetos sin amputación y 11 amputados de NinaPro (DB2 y DB3).",
@@ -919,9 +915,9 @@
     "id": "q31",
     "tipo": "un_fragmento",
     "origen": "claude",
-    "estado": "por_verificar",
-    "pregunta_es": "¿Qué tan bien estima la CNN de Qin et al. los ángulos de la muñeca y la mano, y qué aporta el transfer learning otro día?",
-    "pregunta_en": "How well does the CNN by Qin et al. estimate wrist and hand joint angles, and what does transfer learning add on a different day?",
+    "estado": "verificada",
+    "pregunta_es": "¿Qué tan bien estima la CNN de Qin et al. los ángulos de la muñeca y la mano? ¿Y qué aporta el transfer learning con datos adquiridos en diferentes días?",
+    "pregunta_en": "How well does the CNN by Qin et al. estimate wrist and hand joint angles, and what does transfer learning with data acquired on different days add?",
     "respuesta_es": "Una CNN de dominio temporal predice por regresión tres grados de libertad: flexión/extensión y pronación/supinación de la muñeca, y abrir/cerrar la mano. Con 10 participantes y validación cruzada de 5 pliegues, el coeficiente de correlación (CC) fue de 0.87 a 0.92 en flexión/extensión, de 0.72 a 0.95 en pronación/supinación y de 0.75 a 0.94 en abrir/cerrar. En un segundo experimento, otro día, con cinco participantes y transfer learning con menos datos, el CC subió a 0.90-0.97, 0.84-0.96 y 0.85-0.92.",
     "respuesta_en": "A time-domain CNN predicts three degrees of freedom by regression: wrist flexion/extension, wrist pronation/supination, and hand grip/open. With 10 participants and five-fold cross-validation, the correlation coefficient (CC) was 0.87 to 0.92 for flexion/extension, 0.72 to 0.95 for pronation/supination, and 0.75 to 0.94 for grip/open. In a second experiment on a different day, with five participants and transfer learning on a smaller dataset, CC improved to 0.90-0.97, 0.84-0.96 and 0.85-0.92.",
     "puntos_clave_es": [
@@ -938,7 +934,7 @@
     ],
     "evidencia": {
       "qin2021": [
-        "time-domain CNN model for the regression prediction of joint angles in three degrees of freedom",
+        "extension motion obtained from 10 participants was 0.87",
         "suggesting the effectiveness of the transfer"
       ]
     },
@@ -951,7 +947,7 @@
     "id": "q32",
     "tipo": "un_fragmento",
     "origen": "claude",
-    "estado": "por_verificar",
+    "estado": "verificada",
     "pregunta_es": "¿Desde cuándo existe un sistema comercial de reconocimiento de patrones para controlar prótesis mioeléctricas, y cuántos electrodos puede usar?",
     "pregunta_en": "Since when has a commercial pattern recognition system for controlling myoelectric prostheses been available, and how many electrodes can it use?",
     "respuesta_es": "Desde 2013, cuando se puso a la venta un sistema de reconocimiento de patrones parecido a los de la literatura científica (Coapt). El sistema Coapt puede incluir hasta ocho electrodos de sEMG y normalmente se configura para controlar tantos grados de libertad motorizados como tenga la prótesis.",
@@ -971,8 +967,8 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Scientific overview; Market outline (tabla de sistemas de control)",
-    "notas": "Lo de los ocho electrodos parece venir de una tabla.",
+    "seccion": "Market Outline, \"Control Systems\"",
+    "notas": "Las dos frases de evidencia están en el mismo párrafo (tercero de 'Control Systems'). GROBID deja 'Control Systems' como sección hermana de 'MARKET OUTLINE', no como subsección.",
     "split": null
   },
   {
@@ -996,8 +992,8 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Problemas de las prótesis actuales (lista: Cost)",
-    "notas": "Pareja de q20 (México, sin respuesta). Sirve para ver si el sistema distingue un dato general de uno específico de un país.",
+    "seccion": "Tabla 4 (fila \"Cost\")",
+    "notas": "Pareja de q20 (México, sin respuesta). Sirve para ver si el sistema distingue un dato general de uno específico de un país. La evidencia es una celda de la Tabla 4 (fila 'Cost'). GROBID no la reconoce como tabla: convierte las filas en secciones y deja 'Cost' dentro de 'Durability'.",
     "split": null
   },
   {
@@ -1213,7 +1209,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": null,
+    "seccion": "kaczmarek2019: 3.2.1 \"Used Feature Sets and Classifiers\"; parajuli2019: 3.3 \"Feature Extraction\"; phinyomark2018a: 2.1 \"Multiple Datasets\"; phinyomark2018b: 2.2.5 \"Multi-Feature Sets\"",
     "notas": "El paper original de Hudgins (1993) está descartado: la respuesta solo viene de papers que lo citan. Evité el apóstrofo de \"Hudgins’\" en la evidencia porque es tipográfico (’).",
     "split": null
   },
@@ -1243,7 +1239,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": null,
+    "seccion": "baronalopez2020: 1.5 \"Article Overview\"; macias2025: 3.1.1 \"Origin of the Dataset\"",
     "notas": "Macías 2025 agrega que las etiquetas del grupo de prueba no son públicas.",
     "split": null
   },
@@ -1279,7 +1275,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": null,
+    "seccion": "geng2016: Experiments, \"Experiment 4: Testing on the NinaPro dataset with sparse channels\"; hu2018: Experiments and results, \"Experimental setup\"; wei2021: 2.2 \"Databases\"; lin2024c: 4.1 \"Data\"",
     "notas": "Los papers no coinciden: 49 o 50 según si cuentan el reposo. atzori2014 da los 40 sujetos, pero no el número de gestos en la misma frase.",
     "split": null
   },
@@ -1314,7 +1310,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Lin & He 2024: 4.3.3 \"The effect of the ATL approach\"; Lin & Zhang 2024: 5.1 \"Experimental results\"; Lin & Zhou 2025: Abstract",
+    "seccion": "lin2024b: 4.3.3 \"The effect of the ATL approach\"; lin2024c: 5.1 \"Experimental results\"; lin2025: Abstract",
     "notas": "Los tres comparten primer autor y casi el mismo protocolo: es una buena prueba de si el sistema confunde papers parecidos. Revisión con la regla de fragmento completo: por paper se marca el párrafo con el modelo y la correlación. Se quitaron las frases que marcaban abstracts o introducciones sin números (lin2024b, lin2024c y la Introducción de lin2025).",
     "split": null
   },
@@ -1348,7 +1344,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": null,
+    "seccion": "montazerin2022a: Abstract; montazerin2022b: Abstract",
     "notas": "El dataset de 65 gestos es el de malesevic2021. En el PDF de ViT-HGR, '78,210' sale como '78, 210'.",
     "split": null
   },
@@ -1381,7 +1377,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Atzori 2016: Results y Discussion; Niu 2024: Abstract",
+    "seccion": "atzori2016: Results; Discussion; niu2024: Abstract",
     "notas": "La trampa es la comparabilidad: una buena respuesta debe decir que los protocolos son distintos. Revisión con la regla de fragmento completo: se quitó la frase '17 motions… 8 amputees' porque marca la Introducción, que no da la accuracy. Ese dato (clave para la comparabilidad) está ahí y en 2.1.",
     "split": null
   },
@@ -1414,7 +1410,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": null,
+    "seccion": "zhu2022: Abstract; rumman2024: Abstract",
     "notas": null,
     "split": null
   },
@@ -1880,7 +1876,7 @@
       ]
     },
     "evidencia_parcial": {},
-    "seccion": "Tabla II (en el TEI, GROBID la deja dentro de la sección \"C. TraHGR's Output\")",
+    "seccion": "Tabla II",
     "notas": "Los números por rama salen de la Tabla II. Evidencia de tabla: pie de tabla más valores de una sola celda (no frases que crucen celdas). Revisión con la regla de fragmento completo: se marca la Tabla II (accuracy por rama). Cómo se combinan las ramas está en el pie de la Figura 1. GROBID mete la Tabla II dentro de un párrafo de la sección 'C. TraHGR's Output'.",
     "split": null
   },
