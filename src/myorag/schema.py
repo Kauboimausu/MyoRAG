@@ -1,19 +1,19 @@
 from dataclasses import dataclass
 from typing import Literal, get_args
 
-RefType = Literal["bibr", "table", "figure", "formula", "foot"]
+RefType = Literal["bibr", "table", "figure", "formula", "foot", "url"]
 
 
 @dataclass 
 class Author:
     names: str
     last: str 
-    affiliation: str | None = None
+    affiliation: list[str]
 
 
 @dataclass
 class LocalReference:
-    references_id: str | None
+    target_reference: str | None
     type: RefType
     start: int
     end: int
