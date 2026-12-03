@@ -10,4 +10,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
-CLAUDE.md
+
+**/*.md
+docs/*
+!README.md
