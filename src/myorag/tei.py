@@ -14,15 +14,48 @@ from myorag.schema import (
 )
 
 NS = {"t": "http://www.tei-c.org/ns/1.0"}
+XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 
 
 def parse_reference(reference, start, end):
-    type = reference.get("type")
+    ref_type = reference.get("type")
     target = reference.get("target")
     if target is not None:
         target = target.removeprefix("#")
 
-    return LocalReference(target, type, start, end)
+    return LocalReference(target, ref_type, start, end)
+
+
+def parse_figure(figure):
+    fig_id = figure.get(XML_ID)
+
+    header_element = figure.find("t:head", NS)
+    header = "".join(header_element.itertext()) if header_element is not None else None
+    footer_element = figure.find("t:figDesc", NS)
+    footer = parse_paragraph(footer_element) if footer_element is not None else None
+    return Figure(id=fig_id, header=header, footer=footer)
+
+
+def parse_table(table):
+    table_id = table.get(XML_ID)
+
+    header_element = table.find("t:head", NS)
+    header = "".join(header_element.itertext()) if header_element is not None else None
+    footer_element = table.find("t:figDesc", NS)
+    footer = parse_paragraph(footer_element) if footer_element is not None else None
+    row_elements = table.findall("t:table/t:row", NS)
+    rows = []
+    for row in row_elements:
+        parsed_row = [cell.text for cell in row.findall("t:cell", NS) if cell.text]
+        rows.append(parsed_row)
+
+    notes = table.findall(".//t:note", NS)
+
+    note = " ".join("".join(el.text for el in notes if el.text).split())
+    note = None if note == "" else note
+
+    table = Table(id=table_id, header=header, footer=footer, notes=note, rows=rows)
+    return table
 
 
 def parse_paragraph(paragraph):
@@ -40,20 +73,24 @@ def parse_paragraph(paragraph):
 
 
 def parse_section(section):
+    head = section.find("t:head", NS)
+    if head is not None:
+        title = "".join(head.itertext())
+        number = head.get("n")
+    else:
+        title = None
+        number = None
     section_paragraphs = section.findall("t:p", NS)
-    return [parse_paragraph(paragraph) for paragraph in section_paragraphs]
+    paragraphs = [parse_paragraph(paragraph) for paragraph in section_paragraphs]
+    return Section(title=title, number=number, paragraphs=paragraphs)
 
 
 def parse_author(author):
-    if author.find(".//t:persName", NS) is None:
-        return
-    
+
     last_name = author.findtext(".//t:persName/t:surname", namespaces=NS)
     middle_name = " ".join(
         f.text
-        for f in author.findall(
-            ".//t:persName/t:forename[@type='middle']", namespaces=NS
-        )
+        for f in author.findall(".//t:persName/t:forename[@type='middle']", NS)
         if f.text
     )
     middle_name = None if middle_name == "" else middle_name
@@ -81,15 +118,19 @@ def parse_paper(location):
     root = etree.parse(location).getroot()
 
     paper_id = location.name.removesuffix(".tei.xml")
-    
-    title_element = root.find(".//t:titleStmt/t:title", NS)
-    paper_title = "".join(title_element.itertext())
 
-    authors = root.findall(".//t:sourceDesc//t:author", NS)
+    paper_title = "".join(root.find(".//t:titleStmt/t:title", NS).itertext())
+
+    authors_list = root.findall(".//t:sourceDesc//t:author", NS)
     abstract_sections = root.findall(".//t:abstract/t:div", NS)
     body_sections = root.findall(".//t:body/t:div", NS)
 
-    authors = [parse_author(author) for author in authors]
+    figures_list = root.xpath(".//t:body/t:figure[not(@type)]", namespaces=NS)
+    tables_list = root.findall(".//t:body/t:figure[@type='table']", NS)
+
+    figures = [parse_figure(figure) for figure in figures_list]
+    tables = [parse_table(table) for table in tables_list]
+    authors = [parse_author(author) for author in authors_list]
     abstract = [parse_section(section) for section in abstract_sections]
 
     body = [parse_section(section) for section in body_sections]
@@ -100,8 +141,8 @@ def parse_paper(location):
         title=paper_title,
         abstract=abstract,
         body=body,
-        figures=None,
-        tables=None,
+        figures=figures,
+        tables=tables,
         bibliography=None,
     )
 

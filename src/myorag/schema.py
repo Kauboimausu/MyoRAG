@@ -32,7 +32,7 @@ class Paragraph:
 @dataclass
 class Section:
     title: str | None
-    section_number: str | None
+    number: str | None
     paragraphs: list[Paragraph]
 
 
@@ -40,7 +40,7 @@ class Section:
 class Table:
     id: str
     header: str | None
-    footer: str | None
+    footer: Paragraph | None
     notes: str | None
     rows: list[list[str]]
 
@@ -49,7 +49,7 @@ class Table:
 class Figure:
     id: str
     header: str | None
-    footer: str | None
+    footer: Paragraph | None
 
 
 @dataclass
