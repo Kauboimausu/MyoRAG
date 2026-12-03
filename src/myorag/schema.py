@@ -48,7 +48,6 @@ class Table:
 @dataclass
 class Figure:
     id: str
-    image: str | None  # ruta al archivo de imagen; GROBID no la da con processFulltextDocument
     header: str | None
     footer: str | None
 
